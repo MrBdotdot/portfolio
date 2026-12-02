@@ -209,7 +209,7 @@ export function Resume() {
           className="flex justify-center"
         >
           <motion.a
-            href="https://gofile.me/5ZHwK/WTbJM93Zd"
+            href="/William-Bee-Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.05 }}
